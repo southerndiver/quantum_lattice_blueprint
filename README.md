@@ -2,6 +2,12 @@
 
 An exploratory, relational physics monograph examining how quantum mechanics, fundamental particles, and emergent gravity can arise from a single discrete network of quantized $\hbar/2$ filament tension.
 
+## Authorship & Collaboration Note
+* **Originator & Conceptual Architect:** Daniel Thomas (core premises, relational hardware axioms, physical intuition, and consistency audits).
+* **AI Research Partner:** AI Collaborative Synthesis Engine (formal mathematical derivations, continuum-limit checks, simulation code, and document formatting).
+
+*(Note: The cover page lists **"Author: Daniel Thomas & AI Research Partner"** to reflect a single unified conceptual vision, while the chapter headers use **"Authors: Daniel Thomas & AI Research Partner"** to acknowledge the collaborative synthesis process.)*
+
 ## Core Ontology (The Four-Line Physical Mantra)
 * **Filaments:** Continuous relational strands of quantized $\hbar/2$ rotational tension (strictly one direct $1\,\ell_P$ link per neighbor pair).
 * **Nodes (Space):** Dimensionless physical tension junctions where intersecting filaments meet ($z \approx 12\text{--}14$ in 3D vacuum); their connected web *is* space itself.
